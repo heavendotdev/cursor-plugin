@@ -20,7 +20,8 @@ website is private until you open it to others.
 
 ## Install
 
-Install **Heaven** from Cursor's marketplace, or put this repository in
+Install **Heaven** from
+[cursor.directory](https://cursor.directory/plugins/heaven), or put this repository in
 `~/.cursor/plugins/local/heaven` and reload Cursor. The first time the agent
 uses Heaven, Cursor opens heaven.dev to sign in. Nothing else to configure:
 there are no keys to paste.
