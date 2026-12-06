@@ -1,6 +1,6 @@
 ---
 name: heaven
-description: Use Heaven's tools when someone wants a persistent Linux machine (a Heaven Computer) created, managed or used: running commands in it, moving files, publishing its website, sharing it, or taking and restoring snapshots.
+description: "Use Heaven's tools when someone wants a persistent Linux machine (a Heaven Computer) created, managed or used: running commands in it, moving files, publishing its website, sharing it, or taking and restoring snapshots."
 ---
 
 # Heaven
