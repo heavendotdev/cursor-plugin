@@ -1,0 +1,15 @@
+{
+  "name": "heaven",
+  "displayName": "Heaven",
+  "version": "1.0.0",
+  "description": "Persistent Linux Computers with root for your agents, in pools that share CPU, memory and storage.",
+  "author": {
+    "name": "Heaven",
+    "email": "support@heaven.dev"
+  },
+  "homepage": "https://heaven.dev",
+  "repository": "https://github.com/heavendotdev/cursor-plugin",
+  "license": "Apache-2.0",
+  "keywords": ["linux", "virtual machine", "vm", "server", "cloud", "ssh", "devops", "hosting", "sandbox", "computer"],
+  "logo": "assets/logo.png"
+}
