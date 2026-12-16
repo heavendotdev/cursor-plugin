@@ -9,6 +9,11 @@ Each sandbox is a Linux VM in the selected project. Only use tools offered
 by this connection. If a tool is missing, explain the required permission.
 Never ask for passwords, sign-in codes, tokens or keys. Use browser sign-in.
 
+Choose the intended workspace and project. Access starts read-only, which
+can include files and job output. If the user wants to make changes, explain
+that a member or owner must reconnect and select **Allow changes**. This
+also grants command execution and deletion. Never approve on their behalf.
+
 ## Choose a sandbox
 
 - Use `sandbox_list` before changing an existing sandbox. Match the requested

@@ -20,6 +20,11 @@ Install **Heaven** from
 uses Heaven, Cursor opens heaven.dev to sign in. Nothing else to configure:
 there are no keys to paste.
 
+Choose your project in the browser. Leave **Allow changes** unchecked for
+read-only access, including files and command output. To run commands or
+create a sandbox, reconnect and enable changes as a member or owner. This
+also permits deletion. Existing installations need a new sign-in.
+
 ## Try it
 
 - Which sandboxes in my project are running?
