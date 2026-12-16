@@ -1,45 +1,40 @@
 # Heaven for Cursor
 
-[Heaven (heaven.dev)](https://heaven.dev) gives you persistent Linux virtual
-machines, called Computers, with root access. Ask Cursor's agent to create a
-Computer, run commands in it, move files in and out, publish its website,
-take and restore snapshots, and share it with people.
+[Heaven](https://heaven.dev) gives each coding agent an isolated Linux VM.
+Run a test suite, disconnect and come back for the result. Save files in
+`/work` for a fresh boot, or pause a standard sandbox to resume its processes.
+Nested sandboxes support file saves only.
 
-A Computer keeps its disk and keeps running after the conversation ends.
-Computers in a pool share their CPU, memory and storage, and a Computer's
-website is private until you open it to others.
+The skill helps the agent check the selected project's sandboxes, follow
+queued work and confirm a save. Closing the conversation leaves a running
+sandbox active until it stops or reaches its limit.
 
-## What it adds
-
-- **MCP server:** Heaven's hosted server, `https://heaven.dev/mcp`. Each
-  Heaven command is a tool, such as `view`, `create`, `exec` and
-  `snapshot_create`.
-- **Skill:** `heaven`, which tells the agent how to work with Computers:
-  find them first, follow changes until they finish, and ask before
-  anything that loses data or buys capacity.
+The plugin includes the Heaven skill and the hosted MCP server at
+`https://heaven.dev/mcp`. You choose a project during browser sign-in.
 
 ## Install
 
 Install **Heaven** from
-[cursor.directory](https://cursor.directory/plugins/heaven), or put this repository in
+[Grok Build Directory](https://grok-build.directory/plugins/heaven), or put this repository in
 `~/.cursor/plugins/local/heaven` and reload Cursor. The first time the agent
 uses Heaven, Cursor opens heaven.dev to sign in. Nothing else to configure:
 there are no keys to paste.
 
+Choose your project in the browser. Leave **Allow changes** unchecked for
+read-only access, including files and command output. To run commands or
+create a sandbox, reconnect and enable changes as a member or owner. This
+also permits deletion. Existing installations need a new sign-in.
+
 ## Try it
 
-- "List my Heaven Computers and which are running"
-- "Create a Computer called scratch and show its Linux version"
-- "Take a snapshot of my Computer before I change it"
-
-A command run through the hosted server can take up to 30 seconds and
-returns up to 1 MiB of output. For longer work, the agent starts it in the
-background and checks on it.
+- Which sandboxes in my project are running?
+- Create a sandbox and check its Linux version.
+- Stop that sandbox and keep the files. You can end its running processes.
 
 ## Links
 
 - [MCP docs](https://heaven.dev/docs/mcp)
-- [Pricing](https://heaven.dev/pricing)
+- [Pricing](https://heaven.dev/docs/spending)
 - [Support](https://heaven.dev/docs/support): support@heaven.dev
 - [Privacy](https://heaven.dev/privacy) and [terms](https://heaven.dev/terms)
 
