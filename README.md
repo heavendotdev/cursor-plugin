@@ -7,7 +7,8 @@ Nested sandboxes support file saves only.
 
 The skill helps the agent check the selected project's sandboxes, follow
 queued work and confirm a save. Closing the conversation leaves a running
-sandbox active until it stops or reaches its limit.
+sandbox active until you stop it, its end time comes or it pauses because
+nothing uses it.
 
 The plugin includes the Heaven skill and the hosted MCP server at
 `https://heaven.dev/mcp`. You choose a project during browser sign-in.
@@ -40,4 +41,4 @@ also permits deletion. Existing installations need a new sign-in.
 
 ## License
 
-Apache 2.0. See [LICENSE](LICENSE).
+Apache 2.0. See `LICENSE`.
