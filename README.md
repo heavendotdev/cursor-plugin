@@ -21,16 +21,19 @@ Install **Heaven** from
 uses Heaven, Cursor opens heaven.dev to sign in. Nothing else to configure:
 there are no keys to paste.
 
-Choose your project in the browser. Leave **Allow changes** unchecked for
-read-only access, including files and command output. To run commands or
-create a sandbox, reconnect and enable changes as a member or owner. This
-also permits deletion. Existing installations need a new sign-in.
+Choose your project in the browser as a member or owner. **Full access** is
+selected, so the agent can run commands, change files, create, copy and
+delete sandboxes, save snapshots and open private previews. Running
+sandboxes use project credit. Choose **Read-only** to let it only look. To
+change your choice later, reconnect. Existing installations need a new
+sign-in, also for copies and previews.
 
 ## Try it
 
 - Which sandboxes in my project are running?
 - Create a sandbox and check its Linux version.
 - Stop that sandbox and keep the files. You can end its running processes.
+- Copy that stopped sandbox, then serve the app on port 3000 and show it to me.
 
 ## Links
 
